@@ -167,3 +167,31 @@ Gör detta efter 1--2 andra videor/genomläsningar.
     miljö själv är spännande. Kanske kan du ha en demo i din portfolio
     med en formulärstyrd penna?
 
+## Databas
+
+Läsning:
+
+[DBMS Tutorial](https://www.geeksforgeeks.org/dbms/dbms/)  
+Avsnitten Introduction, Entity Relationship Model samt Relational Model and Functional Dependencies och avslutningsvis Normalization, det är så långt vi ska ta oss teoretiskt om databaser och något ni behöver läsa och och förstå de grundläggande begreppen kring innan kursens slut. 
+
+
+Specifika delar: [How to draw entity relationship diagrams](https://www.geeksforgeeks.org/sql/how-to-draw-entity-relationship-diagrams/) 
+ 
+
+**Varning** Jag har noterat pop-ups med falsk Google-phishing från Geeks for Geeks så var observanta.
+
+Alternativ källa
+
+[Tutorialpoints DBMS](https://www.tutorialspoint.com/dbms/index.htm) 
+Läs introt, Relational Model, Entity Relationship Model samt Normalization in Database Design och Structured Query Language.
+
+**[Interaktiv övning på Scrimba](https://scrimba.com/learn-sql-c0aviq0aha)** I princip enbart språket.
+
+Bra verktyg för att skapa ER-diagram [Drawio](https://www.drawio.com/)
+
+Introvideo för att installera och starta med [PostgreSQL](https://www.youtube.com/watch?v=USOqNVz3gXQ)
+**Mycket bra förberedelse** att ladda ned och testa att skapa en databas
+
+Vill man gå vidare kan man titta på [PostgreSQL Crash Course for Beginners](https://youtu.be/l1X9_4NsnyI?si=jS8FpiEgxVHnDmJ3)
+
+
