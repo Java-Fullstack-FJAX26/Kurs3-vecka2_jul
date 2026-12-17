@@ -1,6 +1,6 @@
-# Självstudieanvisningar – CSS
+# Självstudieanvisningar – CSS, JS och databas grunder
 
-## Självstudieanvisningar
+## Självstudieanvisningar CSS
 
 Denna vecka ska vi lära oss om HTML, en webbsidas struktur samt sätta upp en egen hemsida.
 
@@ -42,7 +42,9 @@ De korta videos du ser nedan är specifika ämnen en bit in i veckans kurs. Den 
 
 Efter 1–2 andra videos/genomläsningar.
 
-- [24 CSS Projects](https://www.youtube.com/watch?v=TzuWIHGFKCQ) – kortare video med ett projekt att koda med bredvid. Prova även att gå in på kreatörens [kurssida på Scrimba](https://v2.scrimba.com/css-challenges-c02p). Kursen är superinteraktiv och du kan ladda ned filer direkt från videon och testa kod direkt i videons editor. Relativt avancerad nivå; övning 1–4 är bra om man gör, kommer man längre så är det bra.
+- [Learn HTML and CSS](https://scrimba.com/learn-html-and-css-c0p)
+- [Intro to UI design Fundamentals](https://scrimba.com/intro-to-ui-design-fundamentals-c0q) Extrakurs för dem som är intresserade. Utanför kursplanen.
+
 
 ## Övningar
 
@@ -63,7 +65,7 @@ CSS-Selectors öva med: [CSS Diner](https://flukeout.github.io/).
 
 
 
-# JUL-studier Javascript
+## Självstudieanvisningar JUL-studier
 
 Glöm inte att vara lediga!
 
@@ -166,7 +168,8 @@ Gör detta efter 1--2 andra videor/genomläsningar.
     början barnsligt lätt, men bonusutmaningen att bygga en motsvarande
     miljö själv är spännande. Kanske kan du ha en demo i din portfolio
     med en formulärstyrd penna?
-
+    
+    
 ## Databas
 
 Läsning:
@@ -193,5 +196,7 @@ Introvideo för att installera och starta med [PostgreSQL](https://www.youtube.c
 **Mycket bra förberedelse** att ladda ned och testa att skapa en databas
 
 Vill man gå vidare kan man titta på [PostgreSQL Crash Course for Beginners](https://youtu.be/l1X9_4NsnyI?si=jS8FpiEgxVHnDmJ3)
+
+
 
 
