@@ -1,4 +1,4 @@
-# Självstudieanvisningar vecka 2 – CSS
+# Självstudieanvisningar – CSS
 
 ## Självstudieanvisningar
 
@@ -63,7 +63,7 @@ CSS-Selectors öva med: [CSS Diner](https://flukeout.github.io/).
 
 
 
-# JUL-studier
+# JUL-studier Javascript
 
 Glöm inte att vara lediga!
 
