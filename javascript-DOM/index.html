@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo 2 - JavaScript och DOM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1 id="page-title">Interaktiv Webbsida</h1>
+            <button id="theme-toggle-btn" class="btn-secondary">Växla Mörkt Läge</button>
+        </header>
+
+        <main class="content-box">
+            <h2>Gilla-Räknare</h2>
+            <p>Antal gilla-markeringar: <span id="like-count">0</span></p>
+            <button id="like-btn" class="btn-primary">Gilla</button>
+
+            <hr>
+
+            <h2>Skicka Hälsning</h2>
+            <div class="input-group">
+                <input type="text" id="name-input" placeholder="Skriv ditt namn">
+                <button id="greet-btn" class="btn-primary">Hälsa</button>
+            </div>
+            <p id="greeting-output" class="output-text"></p>
+        </main>
+    </div>
+</body>
+</html>
